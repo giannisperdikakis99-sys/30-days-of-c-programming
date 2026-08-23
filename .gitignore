@@ -1,0 +1,10 @@
+# Compiled binaries
+*.o
+*.obj
+*.out
+a.out
+*.exe
+
+# OS cruft
+.DS_Store
+Thumbs.db

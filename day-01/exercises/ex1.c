@@ -15,8 +15,8 @@
 int main(void)
 {
     // TODO: print a greeting line containing your name
-
+printf("My name is John and I am from greece\n";
     // TODO: print "I'm learning C!" on its own line
-
+printf("I'm learing C!");
     return 0;
 }
